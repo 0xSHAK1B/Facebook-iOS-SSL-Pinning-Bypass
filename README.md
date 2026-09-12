@@ -4,17 +4,17 @@
 
 **Decrypt and inspect Facebook's full HTTPS traffic on a non-jailbroken iPhone or iPad — 2026 working build.**
 
-[![Download IPA](https://img.shields.io/badge/⬇_Download_IPA_(v574.0.0)-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](../../releases/latest)
+[![Download IPA](https://img.shields.io/badge/⬇_Download_IPA_(v578.1.0.71.72)-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](../../releases/latest)
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/MUH4MM4DSH4KIB)
 
 ![iOS](https://img.shields.io/badge/iOS_14.0+-000000?style=flat-square&logo=apple&logoColor=white)
 ![ARM64](https://img.shields.io/badge/arm64-blue?style=flat-square)
-![Version](https://img.shields.io/badge/Facebook-v574.0.0.41.71-1877F2?style=flat-square&logo=facebook&logoColor=white)
+![Version](https://img.shields.io/badge/Facebook-v578.1.0.71.72-1877F2?style=flat-square&logo=facebook&logoColor=white)
 ![Updated](https://img.shields.io/badge/Updated-Regularly-brightgreen?style=flat-square)
 
 🔓 Pinning defeated&nbsp;&nbsp;·&nbsp;&nbsp;🔐 Login capture&nbsp;&nbsp;·&nbsp;&nbsp;💬 Messenger&nbsp;&nbsp;·&nbsp;&nbsp;📱 No jailbreak
 
-<img width="590" height="1280" alt="Facebook iOS SSL Pinning Bypass PoC – Traffic Captured" src="https://github.com/user-attachments/assets/85ed2b60-d703-4f2e-b283-75e1af845872" />
+<img width="590" height="1280" alt="Image" src="https://github.com/user-attachments/assets/ba410498-06e6-442b-86ab-afeb4921aaf8" />
 
 </div>
 
@@ -27,7 +27,7 @@
 
 | App | Bundle ID | Version | Arch |
 |:----|:----------|:-------:|:----:|
-| **Facebook for iOS** | `com.facebook.Facebook` | `574.0.0.41.71` | `arm64` |
+| **Facebook for iOS** | `com.facebook.Facebook` | `578.1.0.71.72` | `arm64` |
 
 ---
 
