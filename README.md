@@ -4,17 +4,17 @@
 
 **Decrypt and inspect Facebook's full HTTPS traffic on a non-jailbroken iPhone or iPad — 2026 working build.**
 
-[![Download IPA](https://img.shields.io/badge/⬇_Download_IPA_(v578.1.0.71.72)-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](../../releases/latest)
+[![Download IPA](https://img.shields.io/badge/⬇_Download_IPA_(v584.0.0.38.702)-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](../../releases/latest)
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/MUH4MM4DSH4KIB)
 
 ![iOS](https://img.shields.io/badge/iOS_14.0+-000000?style=flat-square&logo=apple&logoColor=white)
 ![ARM64](https://img.shields.io/badge/arm64-blue?style=flat-square)
-![Version](https://img.shields.io/badge/Facebook-v578.1.0.71.72-1877F2?style=flat-square&logo=facebook&logoColor=white)
+![Version](https://img.shields.io/badge/Facebook-v584.0.0.38.70-1877F2?style=flat-square&logo=facebook&logoColor=white)
 ![Updated](https://img.shields.io/badge/Updated-Regularly-brightgreen?style=flat-square)
 
 🔓 Pinning defeated&nbsp;&nbsp;·&nbsp;&nbsp;🔐 Login capture&nbsp;&nbsp;·&nbsp;&nbsp;💬 Messenger&nbsp;&nbsp;·&nbsp;&nbsp;📱 No jailbreak
 
-<img width="590" height="1280" alt="Image" src="https://github.com/user-attachments/assets/ba410498-06e6-442b-86ab-afeb4921aaf8" />
+<img width="586" height="793" alt="Image" src="https://github.com/user-attachments/assets/462ec589-23da-45fc-8755-19deeef6b30d" />
 
 </div>
 
@@ -27,7 +27,7 @@
 
 | App | Bundle ID | Version | Arch |
 |:----|:----------|:-------:|:----:|
-| **Facebook for iOS** | `com.facebook.Facebook` | `578.1.0.71.72` | `arm64` |
+| **Facebook for iOS** | `com.facebook.Facebook` | `584.0.0.38.70` | `arm64` |
 
 ---
 
