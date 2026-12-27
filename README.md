@@ -14,7 +14,7 @@
 
 🔓 Pinning defeated&nbsp;&nbsp;·&nbsp;&nbsp;🔐 Login capture&nbsp;&nbsp;·&nbsp;&nbsp;💬 Messenger&nbsp;&nbsp;·&nbsp;&nbsp;📱 No jailbreak
 
-<img width="1276" height="862" alt="image" src="https://github.com/user-attachments/assets/e6bded8b-20c5-4112-8d4e-4a96b3cfeba8" />
+<img width="1276" height="862" alt="Facebook iOS SSL pinning bypass — HTTPS traffic intercepted in cleartext" src="https://github.com/user-attachments/assets/e6bded8b-20c5-4112-8d4e-4a96b3cfeba8" />
 
 </div>
 
